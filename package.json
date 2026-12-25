@@ -1,0 +1,34 @@
+{
+  "name": "agentoops",
+  "version": "0.1.0",
+  "description": "A private weekly blooper reel for Codex and Claude Code. Find loops, revisit the evidence, share a comic.",
+  "type": "module",
+  "bin": {
+    "agentoops": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js --demo",
+    "site": "node scripts/site.js"
+  },
+  "files": [
+    "src",
+    "assets",
+    "README.zh-CN.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "jsdayuan",
+  "homepage": "https://jsdayuan.github.io/agentoops/",
+  "repository": "github:jsdayuan/agentoops",
+  "keywords": [
+    "codex",
+    "claude-code",
+    "ai-agents",
+    "local-first",
+    "developer-tools",
+    "agent-observability"
+  ]
+}
